@@ -1,0 +1,13 @@
+# Text files are stored with LF line endings.
+* text=auto eol=lf
+
+# Images and fonts are binary and stored directly in Git.
+# Git LFS is not used for this site, so the real files live in the repository.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary

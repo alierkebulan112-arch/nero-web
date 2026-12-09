@@ -1,0 +1,12 @@
+{
+  "title": "Nero — AI Agent and Browser for Windows",
+  "description": "Download Nero AI, a local AI agent, and Nero Browser, a Chromium-based browser, for Windows.",
+  "language": "en",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

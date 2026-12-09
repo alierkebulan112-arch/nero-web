@@ -1,0 +1,13 @@
+# Render Blueprint for the Nero website (static site).
+# In Render: New -> Blueprint -> select this repository.
+# Uses the pnpm version from .mise.toml and the lockfile, publishes ./dist.
+services:
+  - type: web
+    name: nero-site
+    runtime: static
+    buildCommand: npm install -g pnpm@10.34.3 && pnpm install --frozen-lockfile && pnpm build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    # No SPA rewrite on purpose: a missing file (for example a download) must return 404, not index.html.
