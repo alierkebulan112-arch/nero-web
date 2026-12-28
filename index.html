@@ -1,15 +1,49 @@
-БДРЖПБЖТПРИТ<!doctype html>
+<!doctype html>
 <html lang="<!-- figma:lang -->">
   <head>
     <!-- figma:head-start -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title><!-- figma:title --></title>
+    <!-- The title, the description and the picture shown with a shared link are set in .figma/make/site.json.
+         Messengers need the picture's full address: change it there when the site moves to its own domain. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nero" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- The fonts load beside the page: when Google Fonts is slow or blocked, the text still shows at once in a system font. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,400..500&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Nero",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "softwareVersion": "1.0.0",
+        "fileSize": "736 MB",
+        "downloadUrl": "https://github.com/NeroAiAsistant/Nero/releases/latest/download/NeroSetup-1.0.0.exe",
+        "description": "Nero is an AI agent for Windows that works with files, apps and code and asks before anything risky. The installer includes Nero Browser.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
     <!-- figma:head-end -->
   </head>
   <body>
     <!-- figma:body-start -->
     <div id="root"></div>
+    <noscript>
+      <h1>Nero — AI agent for Windows</h1>
+      <p>This page needs JavaScript. You can still download Nero from <a href="https://github.com/NeroAiAsistant/Nero/releases/latest">GitHub</a>.</p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
     <!-- figma:body-end -->
   </body>
