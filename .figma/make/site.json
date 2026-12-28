@@ -5,6 +5,9 @@
   "robots": {
     "index": true
   },
+  "icons": {
+    "icon": "/favicon.png?v=2"
+  },
   "openGraph": {
     "image": "https://nero-site-99kd.onrender.com/media/share.jpg"
   },
